@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 424">
+  <title>FindHouses India</title>
+  <g>
+    <path d="M454.26,113.75,300.36,2.25a11.7,11.7,0,0,0-13.8,0l-25.2,18.4L236,2.25a11.7,11.7,0,0,0-13.8,0l-24.7,17.8-24.6-17.8a11.7,11.7,0,0,0-13.8,0L5,113.75a11,11,0,0,0-4.5,8.8v187.5a11.19,11.19,0,0,0,11.4,11h435.6c6.5,0,11.4-4.8,11.4-11V122.55A10.68,10.68,0,0,0,454.26,113.75Zm-18.4,185.1h-41.6V122.35a10.85,10.85,0,0,0-4.5-8.8l-109.4-79.3,13-9.4,142.5,103Zm-104.6,0V122.35a10.85,10.85,0,0,0-4.5-8.8l-110.2-79.5,12.5-8.9,142.3,103v170.9l-40.1-.2Zm-146.6,0h-37.6v-80.1h37.6Zm23,0v-91.1a11.19,11.19,0,0,0-11.4-11h-60.8c-6.5,0-11.4,4.8-11.4,11v91.1H23.46V128.05L166,25.05l142.5,103V299l-100.8-.1Z" fill="#FFFFFF"/>
+    <text x="230" y="388" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="60" fill="#FFFFFF">FindHouses</text>
+    <text x="230" y="420" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="28" letter-spacing="8" fill="#E2E8F0">INDIA</text>
+  </g>
+</svg>
